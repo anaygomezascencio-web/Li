@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Feliz 30 de septiembre, Lizardo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      background: linear-gradient(135deg, #e0f2fe 0%, #93c5fd 100%);
+      min-height: 100vh;
+      margin: 0;
+      padding: 0;
+    }
+    h1 {
+      animation: brilloAzul 2s ease-in-out infinite alternate;
+    }
+    @keyframes brilloAzul {
+      from { color: #1e3a8a; }
+      to { color: #3b82f6; }
+    }
+    .corazon {
+      position: fixed;
+      font-size: 24px;
+      color: #3b82f6;
+      animation: flotar 8s linear infinite;
+      opacity: 0.7;
+      z-index: 1000;
+    }
+    @keyframes flotar {
+      0% {
+        transform: translateY(100vh) scale(0.8);
+        opacity: 0.7;
+      }
+      100% {
+        transform: translateY(-10vh) scale(1.2);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div style="text-align:center; margin-top:40px; font-family: 'Georgia', serif; position: relative; overflow: hidden;">
+    <h1 style="font-size: 42px; text-shadow: 2px 2px 8px rgba(0,0,0,0.3);">
+      ✨ Feliz 30 de septiembre, Lizardo ✨
+    </h1>
+    <p style="font-size: 20px; color: #2563eb; margin-top: 15px;">
+      Que este día brille con la calma del cielo azul  
+      y la frescura del mar infinito 🌊💙
+    </p>
+  </div>
+  <div style="margin: 30px auto; padding: 20px; background: rgba(224,242,254,0.9); border-radius: 15px; max-width: 600px; box-shadow: 0 4px 10px rgba(0,0,0,0.2); font-family: 'Georgia', serif; text-align: center; position: relative; overflow: hidden;">
+    <h2 style="color:#1e40af;">🌊 Un Poema Azul para Lizardo 🌊</h2>
+    <p style="font-size: 18px; line-height: 1.6; color: #1e3a8a;">
+      Entre mares y cielos claros,<br>
+      tu luz serena guía mi andar,<br>
+      eres calma en la tormenta,<br>
+      y esperanza en cada despertar.
+    </p>
+    <p style="font-size: 18px; line-height: 1.6; color: #1e3a8a;">
+      Que la vida pinte tus días,<br>
+      con la pureza del azul eterno,<br>
+      y que tu alma siempre encuentre,<br>
+      un refugio tierno y sincero.
+    </p>
+  </div>
+  <script>
+    function crearCorazon() {
+      const corazon = document.createElement("div");
+      corazon.classList.add("corazon");
+      corazon.innerHTML = "💙";
+      corazon.style.left = Math.random() * 100 + "vw";
+      corazon.style.animationDuration = (5 + Math.random() * 5) + "s";
+      document.body.appendChild(corazon);
+      setTimeout(() => corazon.remove(), 10000);
+    }
+    setInterval(crearCorazon, 800);
+  </script>
+</body>
+</html>
